@@ -19,12 +19,11 @@ I did this research as a high school student in Boston University's RISE program
 | Eugene Pinsky | MET Dept. of Computer Science, Boston University |
 
 ### Credits
-- **My work:** [the research question and study design, choosing the countries, resolutions and models to compare, running the experiments, analyzing the results, making the figures, and writing the paper. Edit this to match exactly what you did.]
-- **Rashanjot Kaur** (mentor): [her contributions, e.g. guidance on methodology, organizing the code into the `weather_informed` package, and documentation].
-- **Eugene Pinsky:** [faculty supervision].
+Based on the paper's author contribution statement:
+- **Aiden Wang:** methodology, software, formal analysis, investigation, data curation, and visualization; shared in the conceptualization, validation, and original draft.
+- **Rashanjot Kaur:** conceptualization, validation, resources, writing (original draft, review and editing), supervision, and project administration. She also organized the code into the `weather_informed` package and documented the result tables.
+- **Eugene Pinsky:** conceptualization, resources, writing (original draft, review and editing), and supervision.
 - **AI assistance:** much of the pipeline code was written with AI coding assistants. I directed what each part should do, then reviewed, tested, and debugged it.
-
-This repository is a cleaned-up copy of the [original project repository](https://github.com/anacodicAI-labs/weather-informed-modeling), which has the full commit history.
 
 ---
 
