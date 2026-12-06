@@ -10,7 +10,7 @@ This repository contains the pipeline, derived result tables, and figures behind
 
 ## About this project
 
-I did this research as a high school student in Boston University's RISE program (summer 2026), and it became a first-author paper, currently under review.
+I did this research as a high school student in Boston University's RISE program (summer 2026), and it became a first-author paper, accepted at *Forecasting* (MDPI)
 
 | Author | Affiliation |
 |---|---|
