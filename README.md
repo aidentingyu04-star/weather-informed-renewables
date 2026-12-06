@@ -10,7 +10,7 @@ This repository contains the pipeline, derived result tables, and figures behind
 
 ## About this project
 
-I did this research as a high school student in Boston University's RISE program (summer 2026), and it became a first-author paper, accepted at *Forecasting* (MDPI)
+I did this research as a high school student in Boston University's RISE program (summer 2026), and it became a first-author paper, accepted at *Forecasting* (MDPI).
 
 | Author | Affiliation |
 |---|---|
@@ -24,6 +24,8 @@ Based on the paper's author contribution statement:
 - **Rashanjot Kaur:** conceptualization, validation, resources, writing (original draft, review and editing), supervision, and project administration. She also organized the code into the `weather_informed` package and documented the result tables.
 - **Eugene Pinsky:** conceptualization, resources, writing (original draft, review and editing), and supervision.
 - **AI assistance:** much of the pipeline code was written with AI coding assistants. I directed what each part should do, then reviewed, tested, and debugged it.
+
+This repository is a cleaned-up copy of the [original project repository](https://github.com/anacodicAI-labs/weather-informed-modeling), which has the full commit history.
 
 ---
 
@@ -246,7 +248,7 @@ Raw inputs are **not** redistributed here. Each is public and obtainable without
 
 ## Citation
 
-Please cite the paper (A. Wang, R. Kaur, E. Pinsky, *Weather-Informed Modeling of Renewable Electricity Share in Europe*, 2026, under review) rather than this repository. The [original repository](https://github.com/anacodicAI-labs/weather-informed-modeling) has a citation file.
+Please cite the paper (A. Wang, R. Kaur, E. Pinsky, *Weather-Informed Modeling of Renewable Electricity Share in Europe*, *Forecasting*, 2026) rather than this repository. The [original repository](https://github.com/anacodicAI-labs/weather-informed-modeling) has a citation file.
 
 ---
 
