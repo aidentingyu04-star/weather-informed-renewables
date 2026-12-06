@@ -25,8 +25,6 @@ Based on the paper's author contribution statement:
 - **Eugene Pinsky:** conceptualization, resources, writing (original draft, review and editing), and supervision.
 - **AI assistance:** much of the pipeline code was written with AI coding assistants. I directed what each part should do, then reviewed, tested, and debugged it.
 
-This repository is a cleaned-up copy of the [original project repository](https://github.com/anacodicAI-labs/weather-informed-modeling), which has the full commit history.
-
 ---
 
 ## Why this matters
